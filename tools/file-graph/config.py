@@ -1,4 +1,4 @@
-"""file-graph config for hsh_budgetbook. Regenerate: python3 tools/file-graph/build.py"""
+"""file-graph config for bob_cratchit. Regenerate: python3 tools/file-graph/build.py"""
 import sys
 from ana import ROOT, Repo, render, stats, storage_tokens
 
@@ -27,7 +27,7 @@ res = storage_tokens(r,
 r.shared()
 
 data = r.data(
-    title="hsh_budgetbook",
+    title="bob_cratchit",
     summary="수입과 지출을 기록하는 가계부 웹 앱. Vite가 `index.html`(가계부)과 `dashboard.html`(3D 대시보드) 두 페이지를 빌드하고, 데이터는 Supabase(Postgres + RLS)에 저장한다. 저장소 선은 마이그레이션이 만든 테이블·함수를 어느 파일이 쓰는지 보여 준다.",
     contexts={},
     findings=[
