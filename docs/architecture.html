@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>hsh_budgetbook · 전체 구성도</title>
+  <title>bob_cratchit · 전체 구성도</title>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -61,11 +61,11 @@
 <body>
   <div class="frame">
     <p class="eyebrow">Architecture · Diagram Design</p>
-    <h1>hsh_budgetbook 전체 구성도</h1>
+    <h1>bob_cratchit 전체 구성도</h1>
 
     <div class="diagram-container">
       <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc">
-        <title id="architecture-title">hsh_budgetbook 전체 구성도</title>
+        <title id="architecture-title">bob_cratchit 전체 구성도</title>
         <desc id="architecture-desc">GitHub Pages에 올린 가계부와 대시보드 두 정적 페이지가 공용 계산 코드와 Supabase 클라이언트를 함께 쓰고, 클라이언트가 Google 로그인과 RLS로 보호되는 Postgres에 직접 접속하며, 지도 타일과 장소 검색은 OpenStreetMap에서 받고, 별도 앱 Cairn이 읽기 전용 함수로 메모를 가져가며, main 푸시 때 GitHub Actions가 테스트 후 배포하는 구조.</desc>
         <defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">

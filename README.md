@@ -1,9 +1,9 @@
-# hsh_budgetbook
+# bob_cratchit
 
 수입과 지출을 기록하는 가계부 웹 애플리케이션입니다.
 
 - 프런트엔드: Vite + TypeScript (프레임워크 없이 DOM 직접 조작)
-- 배포: GitHub Pages (`https://neosdc.github.io/hsh_budgetbook/`)
+- 배포: GitHub Pages (`https://neosdc.github.io/bob_cratchit/`)
 - 데이터베이스와 로그인: Supabase (Postgres + Row Level Security, Google OAuth)
 
 ## 기능
@@ -33,7 +33,7 @@
 
 ### 전체 구성도
 
-![hsh_budgetbook 전체 구성도: GitHub Pages의 가계부·대시보드 페이지가 공용 계산 코드와 Supabase 클라이언트를 함께 쓰고, 클라이언트가 Google 로그인과 RLS로 보호되는 Postgres에 접속한다. 지도 타일과 장소 검색은 OpenStreetMap에서 받고, Cairn이 메모를 읽기 전용으로 가져간다](docs/architecture.svg)
+![bob_cratchit 전체 구성도: GitHub Pages의 가계부·대시보드 페이지가 공용 계산 코드와 Supabase 클라이언트를 함께 쓰고, 클라이언트가 Google 로그인과 RLS로 보호되는 Postgres에 접속한다. 지도 타일과 장소 검색은 OpenStreetMap에서 받고, Cairn이 메모를 읽기 전용으로 가져간다](docs/architecture.svg)
 
 그림은 [`docs/architecture.html`](docs/architecture.html)에서 만듭니다. 장비를 추가하거나 구조가 바뀌면 이 HTML을 고친 뒤 diagram-design 스킬의 `export_svg.py`로 `docs/architecture.svg`를 다시 만드세요.
 
@@ -50,7 +50,7 @@ GitHub Pages는 서버 코드를 실행하지 못하므로 브라우저가 Supab
 
 ### 폴더 구조
 
-![hsh_budgetbook 폴더 구조: 저장소가 src, supabase/migrations, docs, .github/workflows로 나뉘고 src 안은 로그인·데이터 접근, 가계부 화면, 대시보드, 공용 계산으로 이루어진다](docs/structure.svg)
+![bob_cratchit 폴더 구조: 저장소가 src, supabase/migrations, docs, .github/workflows로 나뉘고 src 안은 로그인·데이터 접근, 가계부 화면, 대시보드, 공용 계산으로 이루어진다](docs/structure.svg)
 
 그림은 [`docs/structure.html`](docs/structure.html)에서 만듭니다. 폴더나 파일이 바뀌면 이 HTML을 고친 뒤 diagram-design 스킬의 `export_svg.py`로 `docs/structure.svg`를 다시 만드세요.
 
@@ -91,7 +91,7 @@ docs/                  전체 구성도(architecture.*)와 폴더 구조도(stru
 
 ```sh
 npm install
-npm run dev        # http://localhost:5173/hsh_budgetbook/ (3D 대시보드: /hsh_budgetbook/dashboard.html)
+npm run dev        # http://localhost:5173/bob_cratchit/ (3D 대시보드: /bob_cratchit/dashboard.html)
 npm test           # 단위 테스트
 npm run build      # 타입 검사 + 프로덕션 빌드 (dist/)
 ```
@@ -107,7 +107,7 @@ npm run build      # 타입 검사 + 프로덕션 빌드 (dist/)
    구글 클라우드 콘솔의 OAuth 클라이언트에는 승인된 리디렉션 URI로
    `https://<프로젝트 ref>.supabase.co/auth/v1/callback` 을 등록합니다.
 3. Authentication > URL Configuration
-   - Site URL: `https://neosdc.github.io/hsh_budgetbook/`
+   - Site URL: `https://neosdc.github.io/bob_cratchit/`
    - Redirect URLs: 위 주소와 `http://localhost:5173/**`
 4. 본인만 쓰는 앱이라면 본인 계정으로 한 번 로그인한 뒤 신규 사용자 가입을 끕니다.
    (로그인하려는 계정이 없으면 "등록된 계정만 로그인할 수 있습니다"라고 표시됩니다.)
